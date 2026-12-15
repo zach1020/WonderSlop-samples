@@ -8,7 +8,15 @@ Every sample in this repository was compiled from a machine-checked Lean 4 plot 
 
 ## v2 Samples (Current Engine)
 
-*Coming soon — stories and Fountain screenplays generated with the v2 engine (26-verb Lean 4 calculus, seeded stochastic solver + 8 dramatic lenses, variable cast/room topologies, dynamic openings/endings, room-scoped camera, Blurb-to-Pipes Director, Title Maker, and up to 36-page Word/PDF/EPUB/Fountain exports).*
+> Generated with **WonderSlop v2+** — 26–30 verb Lean 4 calculus, seeded stochastic solver + 8 dramatic lenses, variable cast/room topologies (`bottle`, `ensemble`, `journey`, `hub`, `split`), dynamic openings/endings, room-scoped camera, Blurb-to-Pipes Director, Title Maker, and up to 36-page Word/PDF/EPUB/Fountain exports.
+
+| Engine | Story | World | Topology / Lens | Style | Verified Properties | Length | File |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`v2`** | **The Escalating Misunderstanding** | *No-Ping Cavern* | `journey` · Comedy of Errors (`farce`) | Spark / Gogol — Deadpan Comic Escalation | `Lean Verified`, `Lévi-Strauss Inversion`, `Tragic Aporia`, `Chekhov Payoff`, `Public Exposure`, `Comic Misread` | 6,675 words (24.3 pp) | [PDF (v2)](samples/custom-no_ping_cavern-plot_1.pdf) |
+
+### About *No-Ping Cavern — The Escalating Misunderstanding* *(v2)*
+
+> **Premise:** Four hyper-online minds trapped underground discover that physical reality cannot be hot-reloaded, while their desperate attempts to engineer a rescue collide with acoustic hubris, escalating misunderstandings, and the secret urge to surrender to a low-poly medieval past.
 
 ---
 
