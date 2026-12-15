@@ -1,14 +1,28 @@
 # WonderSlop Samples
 
-Sample short stories and screenplays generated and typeset with **[WonderSlop](https://github.com/zach1020/WonderSlop)** — a Lean 4 formal narrative calculus (`Env × Inner × Extra` multi-matrix) and interactive local Story Studio.
+Sample novels, novellas, short stories, and screenplays generated and typeset with **[WonderSlop](https://github.com/zach1020/WonderSlop)** — a Lean 4 formal narrative calculus (`Env × Inner × Extra` multi-matrix) and interactive local Story & Novel Studio.
 
-Every sample in this repository was compiled from a machine-checked Lean 4 plot trace and exported directly from WonderSlop's book/script binder.
+Every sample in this repository was compiled from machine-checked Lean 4 plot traces and exported directly from WonderSlop's book/script binder.
 
 ---
 
-## v2 Samples (Current Engine)
+## v3 Novel Samples (Fractal Novel Engine)
 
-> Generated with **WonderSlop v2+** — 26–30 verb Lean 4 calculus, seeded stochastic solver + 8 dramatic lenses, variable cast/room topologies (`bottle`, `ensemble`, `journey`, `hub`, `split`), dynamic openings/endings, room-scoped camera, Blurb-to-Pipes Director, Title Maker, and up to 36-page Word/PDF/EPUB/Fountain exports.
+> Generated with **WonderSlop v3** — multi-chapter **Fractal Novel Engine** with true sequential Lean 4 state chaining across chapters, **Classic Interwoven Novel (`symphonic`)** braided 3-thread architecture, Unified Voice Lock, Tension Waveforms (`breather`), Dormant Chekhov & Semantic Drift Ledgers, Silent Offscreen World Ticks, and streaming whole-novel weaving. *(Note: WonderSlop has since evolved to v4 with an interactive promptable Story-Time Graph, 20–36p expansion sub-scenes, 5-sense place dossiers, living motifs, orbiting pop-in cast, and optional archivist footnotes.)*
+
+| Engine | Title | Architecture / Waveform | Chapters | Voice | Verified Properties | Length | File |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`v3`** | **How to Forge a Meadow** | `symphonic` (Classic Interwoven Threads A / B / C) · `breather` | 7 Chapters | Memoir (Unified Voice Lock) | `Lean Verified`, `Sequential State Chaining`, `Braided Threads`, `Dormant Chekhov`, `Silent Offscreen Ticks` | 25,944 words (77 typeset PDF pp / ~94.3 book pp) | [PDF (v3 Novel)](samples/how-to-forge-a-meadow.pdf) |
+
+### About *How to Forge a Meadow* *(v3 Novel)*
+
+> **Premise:** In the damp, off-season spa town of Altenbrunn in November 1904, Kaspar Lindemann returns after twelve years abroad to liquidate his late uncle's debt-ridden estate and confront Magda von Greif—now married to railway contractor Otto Semmler, whose fortune rests on a forged 1892 land survey signed on the same evening Magda broke off her engagement. Meanwhile, young copyist Liese Halvorsen uncovers two contradictory parish ledgers describing the same twelve-acre meadow, as retired clerk Father Emil Novak wrestles over the missing folio he hid twelve years ago.
+
+---
+
+## v2 Short-Form Samples
+
+> Generated with **WonderSlop v2** — 26–30 verb Lean 4 calculus, seeded stochastic solver + 8 dramatic lenses, variable cast/room topologies (`bottle`, `ensemble`, `journey`, `hub`, `split`), dynamic openings/endings, room-scoped camera, Blurb-to-Pipes Director, Title Maker, and up to 36-page Word/PDF/EPUB/Fountain exports.
 
 | Engine | Story | World | Topology / Lens | Style | Verified Properties | Length | File |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
